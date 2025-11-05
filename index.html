@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>For Vanshitha Ji 💖</title>
+  <style>
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(135deg, #ffe0f0, #fff8f8);
+      overflow: hidden;
+    }
+
+    .card {
+      position: relative;
+      width: 90%;
+      max-width: 420px;
+      padding: 25px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.95);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+      text-align: center;
+      animation: fadeIn 2s ease-in-out;
+      z-index: 2;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .name {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #ff2f8b;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+      text-shadow: 0 0 8px #ff8fc0, 0 0 15px #ff5fa5;
+      animation: glow 3s ease-in-out infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #ff8fc0, 0 0 20px #ff5fa5; }
+      to { text-shadow: 0 0 20px #ff5fa5, 0 0 40px #ff2f8b; }
+    }
+
+    h1 {
+      color: #ff4f8b;
+      margin-bottom: 10px;
+      font-size: 1.4rem;
+    }
+
+    .message {
+      background: rgba(255, 240, 245, 0.8);
+      padding: 15px;
+      border-radius: 12px;
+      font-size: 0.95rem;
+      line-height: 1.5;
+      color: #4b2c3e;
+    }
+
+    iframe {
+      border-radius: 12px;
+      margin-top: 20px;
+      width: 100%;
+      height: 152px;
+    }
+
+    /* 💖 Floating Hearts */
+    .hearts {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    .heart {
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background-color: rgba(255, 105, 180, 0.8);
+      transform: rotate(45deg);
+      animation: float 8s linear infinite;
+      opacity: 0.8;
+    }
+
+    .heart::before,
+    .heart::after {
+      content: '';
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background-color: rgba(255, 105, 180, 0.8);
+      border-radius: 50%;
+    }
+
+    .heart::before { top: -10px; left: 0; }
+    .heart::after { top: 0; left: -10px; }
+
+    @keyframes float {
+      0% { transform: translateY(100vh) rotate(45deg); opacity: 0; }
+      10% { opacity: 1; }
+      100% { transform: translateY(-10vh) rotate(45deg); opacity: 0; }
+    }
+
+    /* Responsive */
+    @media (max-width: 480px) {
+      body {
+        padding: 10px;
+        min-height: 100vh;
+      }
+      .card {
+        width: 100%;
+        padding: 20px;
+        margin: 40px 0;
+      }
+      .name {
+        font-size: 1.7rem;
+      }
+      h1 {
+        font-size: 1.2rem;
+      }
+      .message {
+        font-size: 0.9rem;
+      }
+      iframe {
+        height: 130px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="hearts" id="hearts"></div>
+
+  <div class="card">
+    <div class="name">Vanshitha Ji 💖</div>
+    <h1>Hey — I Miss Our Talks 🌸</h1>
+    <div class="message">
+      <p>I know you’re busy, and I don’t want to bother you. I just wanted to remind you how much you mean to me. Your smile makes everything brighter, and I really miss it. 💖</p>
+      <p>Maybe this little card and song will bring a smile today. 🌷</p>
+      <p><strong>— Missing You 💌</strong></p>
+    </div>
+
+    <!-- 🎵 Spotify player (replace link anytime) -->
+    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/2QNU1aSZwHbdlVGK6IrX8V?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+  </div>
+
+  <script>
+    // 💖 Floating Hearts Animation
+    const heartsContainer = document.getElementById('hearts');
+    for (let i = 0; i < 20; i++) {
+      const heart = document.createElement('div');
+      heart.className = 'heart';
+      heart.style.left = Math.random() * 100 + '%';
+      heart.style.animationDuration = 6 + Math.random() * 6 + 's';
+      heart.style.animationDelay = Math.random() * 5 + 's';
+      heartsContainer.appendChild(heart);
+    }
+  </script>
+</body>
+</html>
